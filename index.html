@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GrayCherry OÜ — Remote business support in Estonia</title>
+<meta name="description" content="GrayCherry OÜ provides remote administrative, communication and WordPress content support for Dutch companies working in Estonia.">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root {
+    --gray-900: #2b2b2b;
+    --gray-700: #545454;   /* logo gray */
+    --gray-500: #6b6b6b;
+    --gray-200: #e4e4e4;
+    --gray-50:  #f8f8f8;   /* logo background */
+    --cherry:   #7a0606;   /* logo cherry */
+    --cherry-dark: #5c0404;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--gray-900);
+    line-height: 1.6;
+    background: #fff;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+  header { border-bottom: 1px solid var(--gray-200); background: #fff; position: sticky; top: 0; z-index: 10; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--gray-700); }
+  .brand img { width: 40px; height: 40px; }
+  .brand span { font-weight: 700; font-size: 1.1rem; }
+  .brand b { color: var(--cherry); }
+  nav a { color: var(--gray-500); text-decoration: none; margin-left: 20px; font-size: .95rem; }
+  nav a:hover { color: var(--cherry); }
+  nav a.phone { color: var(--cherry); font-weight: 600; }
+
+  .hero { padding: 64px 0 56px; background: var(--gray-50); }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 220px; gap: 40px; align-items: center; }
+  .hero h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; margin-bottom: 16px; }
+  .hero p { font-size: 1.1rem; color: var(--gray-500); margin-bottom: 28px; }
+  .hero img { width: 100%; height: auto; }
+  .btn {
+    display: inline-block; background: var(--cherry); color: #fff; text-decoration: none;
+    padding: 12px 24px; border-radius: 6px; font-weight: 600;
+  }
+  .btn:hover { background: var(--cherry-dark); }
+
+  section { padding: 52px 0; }
+  section.alt { background: var(--gray-50); }
+  h2 { font-size: 1.5rem; margin-bottom: 22px; }
+  h2::after { content: ""; display: block; width: 40px; height: 3px; background: var(--cherry); margin-top: 8px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .card { background: #fff; border: 1px solid var(--gray-200); border-radius: 8px; padding: 20px; }
+  .card h3 { font-size: 1.05rem; margin-bottom: 6px; color: var(--gray-700); }
+  .card p { color: var(--gray-500); font-size: .95rem; }
+
+  ul.examples { list-style: none; }
+  ul.examples li {
+    background: var(--gray-50); border-left: 3px solid var(--cherry); padding: 12px 16px; margin-bottom: 10px;
+    font-style: italic;
+  }
+  ul.plain { padding-left: 20px; color: var(--gray-500); }
+  ul.plain li { margin-bottom: 6px; }
+
+  .about { display: grid; grid-template-columns: 160px 1fr; gap: 32px; align-items: start; }
+  .avatar {
+    width: 160px; height: 160px; border-radius: 50%; object-fit: cover;
+    background: var(--gray-200); display: flex; align-items: center; justify-content: center;
+    color: var(--gray-700); font-size: 2.4rem; font-weight: 700;
+  }
+  .about h3 { font-size: 1.15rem; margin-bottom: 2px; }
+  .about .role { color: var(--cherry); font-weight: 600; margin-bottom: 12px; }
+  .about p { color: var(--gray-500); margin-bottom: 10px; }
+
+  .contact p { margin-bottom: 6px; }
+  .contact a { color: var(--cherry); }
+
+  footer { border-top: 1px solid var(--gray-200); padding: 24px 0; color: var(--gray-500); font-size: .85rem; }
+
+  @media (max-width: 680px) {
+    nav a:not(.phone) { display: none; }
+    .hero .wrap { grid-template-columns: 1fr; }
+    .hero img { width: 140px; }
+    .about { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <img src="icon.png" alt="GrayCherry logo">
+      <span>Gray<b>Cherry</b> OÜ</span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="phone" href="mailto:elizabetivanov@gmail.com">Email us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Your remote business support in Estonia</h1>
+        <p>We help Dutch companies that work with Estonia handle the small local tasks: customer communication, paperwork, website content and translations — so you don't need to hire staff here.</p>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <img src="logo.png" alt="GrayCherry">
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Administration</h3>
+          <p>Filling in forms and documents, preparing information, keeping track of small tasks until they are done.</p>
+        </div>
+        <div class="card">
+          <h3>Customer communication</h3>
+          <p>Contact with your Estonian customers and partners by email or phone, in Estonian or Russian.</p>
+        </div>
+        <div class="card">
+          <h3>WordPress content</h3>
+          <p>Updating texts, photos, prices, pages and posts on your existing WordPress website, and checking that everything displays correctly.</p>
+        </div>
+        <div class="card">
+          <h3>Translation &amp; localisation</h3>
+          <p>Estonian and Russian versions of your website texts, letters and materials — adapted, not just translated.</p>
+        </div>
+        <div class="card">
+          <h3>Local research &amp; coordination</h3>
+          <p>Finding Estonian service providers, requesting quotes, contacting local companies and institutions on your behalf.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Typical requests</h2>
+      <ul class="examples">
+        <li>“Please change the price and photo on our Estonian web page.”</li>
+        <li>“An Estonian customer sent us this message. Could you contact them and find out what they need?”</li>
+        <li>“We need to fill in this Estonian form — could you take a look?”</li>
+        <li>“Find two local companies offering this service and get quotes.”</li>
+        <li>“Here is a new English text. Please publish it and add Estonian and Russian versions.”</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How we work</h2>
+      <ul class="plain">
+        <li>Fully remote — you send tasks by email, we send back the result.</li>
+        <li>A small team, so your tasks don't stop when one of us is away.</li>
+        <li>Monthly hour packages, starting from a few hours per month.</li>
+        <li>Written service agreement and monthly invoice from an Estonian company.</li>
+        <li>Personal data handled under a data processing agreement (GDPR).</li>
+        <li>Languages: Estonian, Russian and English (written communication).</li>
+      </ul>
+      <p style="margin-top:18px;color:var(--gray-500)">We do not offer website development or programming, CRM setup, or accounting and tax advice.</p>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <h2>About</h2>
+      <div class="about">
+        <!-- TODO: заменить на фото: <img class="avatar" src="elizabet.jpg" alt="Elizabet Ivanov"> -->
+        <div class="avatar">EI</div>
+        <div>
+          <h3>Elizabet Ivanov</h3>
+          <div class="role">Founder and board member</div>
+          <p>I founded GrayCherry OÜ in 2024. Before that, I worked for several years as a management assistant and business consultant in Estonian companies: managing documentation, occupational health and safety records and food hygiene (HACCP) systems, organising training in Estonian and Russian, and stepping in for HR, sales and service managers when needed.</p>
+          <p>I hold a BA in Humanities from Tallinn University (Russian philology, with Estonian language and translation theory) and have studied front-end development (HTML, CSS, JavaScript).</p>
+        </div>
+      </div>
+
+      <!-- TODO: блок команды — добавить, когда будут фото и согласие коллег
+      <div class="about" style="margin-top:36px">
+        <img class="avatar" src="colleague.jpg" alt="Name">
+        <div>
+          <h3>Name</h3>
+          <div class="role">Role</div>
+          <p>One or two sentences.</p>
+        </div>
+      </div>
+      -->
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>The best way to reach us is by email — just describe your task and we will reply with next steps.</p>
+      <p>Email: <a href="mailto:elizabetivanov@gmail.com">elizabetivanov@gmail.com</a></p>
+      <!-- TODO: телефон коллеги для звонков на английском:
+      <p>Phone (English): <a href="tel:+372XXXXXXXX">+372 XXXX XXXX</a></p>
+      -->
+      <p>Tallinn, Estonia</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    GrayCherry OÜ · Registry code 16911554 · Tallinn, Estonia
+  </div>
+</footer>
+
+</body>
+</html>
